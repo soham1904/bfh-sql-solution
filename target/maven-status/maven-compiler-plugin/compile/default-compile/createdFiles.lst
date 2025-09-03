@@ -1,0 +1,4 @@
+com\example\bfhsql\model\GenerateWebhookResponse.class
+com\example\bfhsql\BfhSqlApplication.class
+com\example\bfhsql\service\WebhookService.class
+com\example\bfhsql\config\StartupRunner.class
